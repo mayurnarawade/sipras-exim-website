@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SIPRAS EXIM">
+  <rect width="64" height="64" rx="12" fill="#0d3f35"/>
+  <circle cx="32" cy="31" r="21" fill="#fffaf1"/>
+  <path d="M18 37h28l-4 7H22l-4-7Z" fill="#168db6"/>
+  <path d="M24 30h20v7H24z" fill="#1ca8d4"/>
+  <path d="M30 18c7 0 12 5 12 12H18c0-7 5-12 12-12Z" fill="#f28b23"/>
+  <path d="M18 47c5 3 9-3 14 0s9-3 14 0" fill="none" stroke="#b52a62" stroke-width="3" stroke-linecap="round"/>
+</svg>

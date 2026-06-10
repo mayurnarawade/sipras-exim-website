@@ -389,19 +389,46 @@ textarea {
 
 .mini-seal {
   display: grid;
-  min-height: 250px;
-  place-items: center;
-  padding: 28px;
+  grid-template-columns: 104px 1fr;
+  gap: 22px;
+  align-items: center;
+  min-height: 164px;
+  padding: 30px 32px 26px;
   background: linear-gradient(135deg, rgba(25, 104, 77, 0.08), rgba(20, 52, 92, 0.08)), #fff;
 }
 
 .mini-seal img {
-  width: min(230px, 70%);
+  width: 104px;
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;
-  filter: drop-shadow(0 22px 34px rgba(20, 52, 92, 0.18));
+  filter: drop-shadow(0 16px 24px rgba(20, 52, 92, 0.16));
   animation: sealFloat 4.8s ease-in-out infinite;
+}
+
+.seal-copy span {
+  display: inline-flex;
+  margin-bottom: 8px;
+  color: var(--green);
+  font-size: 0.74rem;
+  font-weight: 950;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.seal-copy h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.18rem, 2vw, 1.55rem);
+  font-weight: 950;
+  line-height: 1.18;
+}
+
+.seal-copy p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.58;
 }
 
 .about-panel dl {
@@ -410,7 +437,7 @@ textarea {
   border-top: 1px solid var(--line);
 }
 
-.about-panel div {
+.about-panel dl > div {
   display: grid;
   grid-template-columns: 104px 1fr;
   gap: 18px;
@@ -418,7 +445,7 @@ textarea {
   border-bottom: 1px solid var(--line);
 }
 
-.about-panel div:last-child {
+.about-panel dl > div:last-child {
   border-bottom: 0;
 }
 
@@ -933,13 +960,27 @@ textarea {
     padding: 66px 0;
   }
 
-  .about-panel div {
+  .about-panel dl > div {
     grid-template-columns: 1fr;
     gap: 6px;
   }
 
   .mini-seal {
-    min-height: 210px;
+    grid-template-columns: 76px 1fr;
+    min-height: 0;
+    padding: 24px 18px;
+  }
+
+  .mini-seal img {
+    width: 76px;
+  }
+
+  .seal-copy h3 {
+    font-size: 1.06rem;
+  }
+
+  .seal-copy p {
+    font-size: 0.88rem;
   }
 
   .service-card {
